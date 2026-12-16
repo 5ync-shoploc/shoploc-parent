@@ -1,6 +1,5 @@
 # Architecture de code de ShopLoc
 
----
 
 ## 1. Style d'architecture
 
