@@ -1,4 +1,4 @@
-# DATA.md — Persistance des données (ShopLoc)
+# DATA - Persistance des données (ShopLoc)
 
 > Documente uniquement ce qui est implémenté à date du MVP. Les éléments
 > prévus mais non encore faits sont listés en fin de document (§ Limites).
