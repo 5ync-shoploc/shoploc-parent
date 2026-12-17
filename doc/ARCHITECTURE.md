@@ -1,4 +1,4 @@
-# ShopLoc — Architecture micro-services
+# ShopLoc - Architecture micro-services
 
 ## 1. Vue d'ensemble
 
