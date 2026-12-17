@@ -1,4 +1,4 @@
-# SopLoc — Démarrer ShopLoc (Run)
+# SopLoc - Démarrer ShopLoc (Run)
 
 > Documente uniquement ce qui est en place à date du MVP (docker-compose
 > `shoploc-infrastructure`, lancement local service par service).
