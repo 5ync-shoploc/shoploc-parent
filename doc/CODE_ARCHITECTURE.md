@@ -1,4 +1,4 @@
-# Architecture de code - ShopLoc
+# ShopLoc - Architecture de code
 
 
 ## 1. Style d'architecture
