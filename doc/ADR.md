@@ -1,4 +1,4 @@
-# ADR – ShopLoc
+# ShopLoc - ADR
 
 Ce fichier regroupe les décisions d'architecture prises par l'équipe 5YNC sur ShopLoc. Pour chacune, on garde la même trame : le contexte, les options qu'on a regardées, ce qu'on a choisi, pourquoi, et ce que ça implique.
 
