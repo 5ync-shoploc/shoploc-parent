@@ -1,4 +1,4 @@
-# COMMUNICATION.md — Communication entre micro-services (ShopLoc)
+# SopLoc — Communication entre micro-services
 
 ## 1. Vue d'ensemble
 
