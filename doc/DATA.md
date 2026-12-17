@@ -1,4 +1,4 @@
-# DATA - Persistance des données (ShopLoc)
+# SopLoc - Persistance des données 
 
 > Documente uniquement ce qui est implémenté à date du MVP. Les éléments
 > prévus mais non encore faits sont listés en fin de document (§ Limites).
